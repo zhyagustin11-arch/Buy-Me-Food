@@ -1,0 +1,80 @@
+/* GENERAL PAGE DESIGN */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background: #ffe4ef;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* MAIN CONTAINER */
+.container { 
+    background: white;
+    width: 100%;
+    max-width: 400px;
+
+    padding: 40px 25px
+    border-radius 25px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 25px rgba(255,105,150,0.2)
+}
+
+/* HEADING */
+h1{
+    color: #ff5c91;
+    font-size: 32px;
+    margin-bottom: 15px
+}
+
+/* PARAGRAPH */
+p {
+    color: #777;
+    font-size: 17px;
+    margin-bottom: 25px
+}
+/* BUTTON DESIGN */
+button {
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* YES BUTTON */
+#yesButton {
+    background: #ff4081;
+    transform: scale(1.1);
+}
+
+/* NO BUTTON */
+#noButton {
+    background: #eeeeee;
+    color: #777;
+}
+
+#noButton:hover {
+    background: #dddddd
+}
+
+/* MESSAGE */
+#message {
+    color: #ff5c91;
+    font-weight: bold;
+    margin-top: 25px;
+}
